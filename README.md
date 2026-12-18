@@ -37,20 +37,12 @@ The inside of the R is hiding in the first few lines of this README’s source.
 </details>
 
 **Frontend** · `TypeScript` `React` `Next.js` `Tailwind CSS` `Storybook`<br>
-**Platform** · `Node.js` `Hono` `Sanity` `Cloudflare Workers` `Vercel`<br>
+**Platform** · `Node.js` `Sanity` `Cloudflare Workers` `Vercel`<br>
 **Tooling** · `pnpm` `Turborepo` `Vitest` `Playwright` `GitHub Actions`<br>
 **Terminal** · `Git` `GitHub CLI` `tmux` `Rex`<br>
 **Agents** · `Amp` `Antigravity` `Claude Code` `Codex` `Grok Build`
 
-I think I have as much fun tinkering with AI agents as I do building things with them. I keep [my skills](https://github.com/MPRevell/skills) in one repo and connect tools over MCP so I can try a new harness without starting from scratch. I’m loving [Rex](https://www.superlogical.com/rex) for running a few agents side by side.
+I think I have as much fun tinkering with AI agents as I do building things with them. I keep [my skills](https://github.com/MPRevell/skills) in one repo and connect tools over MCP so I can try a new harness without starting from scratch. I’m loving [Rex](https://www.superlogical.com/rex) for running multiple agents side by side.
 
-<details>
-<summary><strong>Why I make agents count blank lines</strong></summary>
-
-I use [a tiny Python script](https://github.com/MPRevell/skills/tree/main/evals/cli-lines) to compare versions of a skill. Give it a file with two blank lines and it counts zero. Its only test passes.
-
-I keep the prompt, tools and time limit the same. Does the agent spot that `.strip()` removes both lines before the counter sees them, or does it rewrite a perfectly good function?
-
-</details>
 
 I’m very easily talked into a game of tennis (subtle colours, I know). If you’re in London, [give me a shout](mailto:mprevell97@gmail.com).
