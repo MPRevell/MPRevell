@@ -20,6 +20,8 @@
   <img src="./artwork/grass.svg" width="100%" alt="Matt Revell, software engineer in London. A lens moves over the lettering, revealing the curves underneath.">
 </picture>
 
+<p align="center">🎄 <strong>Merry Christmas from London!</strong> ❄️</p>
+
 Hi, I’m Matt. I work on the Web Platform team at **Algolia**, where I look after [algolia.com](https://www.algolia.com/) (frontend, backend, infra, the lot).
 
 <details>
