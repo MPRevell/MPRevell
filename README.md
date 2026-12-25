@@ -48,3 +48,12 @@ I think I have as much fun tinkering with AI agents as I do building things with
 
 
 I’m very easily talked into a game of tennis (subtle colours, I know). If you’re in London, [give me a shout](mailto:mprevell97@gmail.com).
+
+<details>
+<summary>🎁 <strong>Pull a Christmas cracker</strong></summary>
+
+Why does the Christmas tree use Git?
+
+To keep track of all its branches.
+
+</details>
