@@ -14,13 +14,13 @@
 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./artwork/grass-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./artwork/grass-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./artwork/grass-dark.svg">
-  <img src="./artwork/grass.svg" width="100%" alt="Matt Revell, software engineer in London. A lens moves over the lettering, revealing the curves underneath.">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./artwork/midnight-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./artwork/midnight-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./artwork/midnight-dark.svg">
+  <img src="./artwork/midnight.svg" width="100%" alt="Matt Revell, software engineer in London. Fireworks above the lettering as a lens reveals its curves.">
 </picture>
 
-<p align="center">🎄 <strong>Merry Christmas from London!</strong> ❄️</p>
+<p align="center">🎆 <strong>Happy New Year from London!</strong> ✨</p>
 
 Hi, I’m Matt. I work on the Web Platform team at **Algolia**, where I look after [algolia.com](https://www.algolia.com/) (frontend, backend, infra, the lot).
 
@@ -50,10 +50,13 @@ I think I have as much fun tinkering with AI agents as I do building things with
 I’m very easily talked into a game of tennis (subtle colours, I know). If you’re in London, [give me a shout](mailto:mprevell97@gmail.com).
 
 <details>
-<summary>🎁 <strong>Pull a Christmas cracker</strong></summary>
+<summary>🎇 <strong>Watch the London fireworks</strong></summary>
 
-Why does the Christmas tree use Git?
-
-To keep track of all its branches.
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./artwork/london-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./artwork/london-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./artwork/london-dark.svg">
+  <img src="./artwork/london.svg" width="100%" alt="Fireworks above Big Ben and the London Eye welcome 2027.">
+</picture>
 
 </details>
