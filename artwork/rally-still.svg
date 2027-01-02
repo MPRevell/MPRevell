@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 324" role="img" aria-labelledby="title">
+<title id="title">A looping cross-court tennis rally on grass</title>
+<style>
+text{font:600 16px ui-monospace,monospace;letter-spacing:2px;fill:#edf7dc}
+.ball{transform:translate(450px,158px)}
+.shadow{transform:translate(455px,171px)}
+.left{transform:translate(153px,220px)}
+.right{transform:translate(153px,220px)}
+</style>
+<defs>
+<pattern id="grass" width="88" height="324" patternUnits="userSpaceOnUse"><rect width="44" height="324" fill="#fff" opacity=".035"/></pattern>
+<g id="bat" stroke="#edf7dc" fill="none"><path d="M-4 20L0 34 5 20M0 34V52" stroke-width="4"/><ellipse rx="15" ry="22" stroke-width="4"/><path d="M-6-18V18M0-20V20M6-18V18M-11-10H11M-13 0H13M-11 10H11" opacity=".7"/><path d="M0 39V54" stroke="#d5f442" stroke-width="7"/></g>
+</defs>
+<rect width="900" height="324" rx="10" fill="#0b2926"/>
+<rect x="105" y="18" width="690" height="288" fill="#135044"/>
+<rect x="105" y="18" width="690" height="288" fill="url(#grass)"/>
+<path d="M198 46H702V278H198ZM198 75H702M198 249H702M315 75V249M585 75V249M315 162H585M198 162h8M702 162h-8" fill="none" stroke="#edf7dc" stroke-width="2.4"/>
+<path d="M456 35V289" stroke="#082923" stroke-width="9" opacity=".45"/>
+<path d="M450 35V289" stroke="#edf7dc" stroke-width="4"/>
+<g fill="#edf7dc"><circle cx="450" cy="35" r="5"/><circle cx="450" cy="289" r="5"/></g>
+<text transform="translate(58 162) rotate(-90)" text-anchor="middle">REVELL</text>
+<text transform="translate(842 162) rotate(90)" text-anchor="middle">YOU</text>
+<use href="#bat" class="left"/>
+<g transform="translate(900 324) rotate(180)"><use href="#bat" class="right"/></g>
+<ellipse class="shadow" rx="9" ry="6" fill="#031b17" opacity=".55"/>
+<g class="ball"><circle r="9" fill="#d5f442" stroke="#18391d"/><path d="M-7-5Q0 0-7 5M7-5Q0 0 7 5" fill="none" stroke="white" stroke-width="1.6"/></g>
+</svg>
